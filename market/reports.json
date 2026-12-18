@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "months": [
+  {
+   "key": "2026-11",
+   "label": "November 2026",
+   "fairfield": {
+    "file": "2026-11-fairfield.webp",
+    "w": 1200,
+    "h": 1440,
+    "alt": "Fairfield Market Update, November 2026. Single-family home sales in Fairfield compared with November 2025: 45 homes sold (49 in November 2025), median sale price $980,000 ($975,000), median days on market 31 (12), sale price to list price 100.0% (100.3%). Source: SmartMLS."
+   },
+   "neighborhoods": {
+    "file": "2026-11-neighborhoods.webp",
+    "w": 1200,
+    "h": 2274,
+    "alt": "Fairfield Market Update by neighborhood, 12 months ending November 30, 2026, single-family closed sales. Median sale price for the prior and current period, current price per square foot and its change: Fairfield Beach, 91 sales, $1,530,000 to $1,650,000, $742, +16.9%. Greenfield Hill, 85 sales, $1,600,000 to $1,640,000, $453, +9.4%. Lake Hills, Lake Mohegan and Fairfield Woods, 56 sales, $902,000 to $870,000, $427, +8.5%. Southport and Sasco, 55 sales, $1,912,500 to $1,700,000, $598, +9.7%. Stratfield, 96 sales, $761,000 to $815,000, $397, +2.5%. Tunxis Hill, 42 sales, $586,250 to $587,500, $383, +2.6%. University Area, 141 sales, $910,000 to $1,150,000, $485, +9.9%. All Fairfield, 567 sales, $1,060,000 to $1,165,000, $478, +6.4%. Source: SmartMLS."
+   }
+  }
+ ]
+}
